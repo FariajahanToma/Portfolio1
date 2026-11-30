@@ -1,0 +1,185 @@
+<title>Faria Jahan Toma</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: one calm column. Hero with portrait, then teaching story, education as a dated path, skills, contact. */
+:root{
+  --bg:#F5F6FB; --surface:#FFFFFF; --fg:#15182E; --muted:#555A75; --line:#DDE0EE;
+  --accent:#3A3FA6; --accent-ink:#FFFFFF; --chalk:#F0C648; --chip:#E8EAF8;
+  --display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
+  --body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0F1120; --surface:#181B31; --fg:#ECEDF8; --muted:#A3A8C6; --line:#2A2E4D;
+  --accent:#9EA4FF; --accent-ink:#0F1120; --chalk:#F0C648; --chip:#23274A; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0F1120; --surface:#181B31; --fg:#ECEDF8; --muted:#A3A8C6; --line:#2A2E4D;
+  --accent:#9EA4FF; --accent-ink:#0F1120; --chalk:#F0C648; --chip:#23274A; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.65;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0}
+.wrap{max-width:880px;margin:0 auto}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;line-height:1.15;margin:0}
+.label{font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:600}
+
+header.hero{display:grid;grid-template-columns:230px 1fr;gap:40px;align-items:center;padding-block:56px 40px}
+.portrait{width:230px;max-width:100%;aspect-ratio:1/1;border-radius:28px 28px 28px 80px;object-fit:cover;object-position:50% 20%;background:var(--chip);border:1px solid var(--line)}
+.hero h1{font-size:clamp(2.4rem,6vw,3.9rem);font-weight:700;letter-spacing:-.02em;margin:10px 0 12px}
+.hero .role{font-size:1.15rem;color:var(--muted);margin:0 0 18px}
+.hero .role b{color:var(--fg);font-weight:600}
+.objective{max-width:56ch;margin:0;font-size:1.05rem;padding-left:16px;border-left:4px solid var(--chalk)}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.btn{font:600 .95rem var(--body);padding:11px 18px;border-radius:999px;border:1.5px solid var(--accent);background:var(--accent);color:var(--accent-ink);text-decoration:none;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--accent)}
+
+section{padding-block:36px;border-top:1px solid var(--line)}
+section>h2{font-size:1.7rem;margin:6px 0 20px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.two>*{min-width:0}
+
+.subjects{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 22px;padding:0;list-style:none}
+.subjects li{font-family:var(--display);font-weight:600;font-size:1.05rem;padding:8px 18px;border-radius:999px;background:var(--chip)}
+.list{margin:0;padding:0;list-style:none;display:grid;gap:12px}
+.list li{padding-left:26px;position:relative}
+.list li::before{content:"";position:absolute;left:0;top:.62em;width:12px;height:3px;background:var(--chalk);border-radius:2px}
+
+.path{margin:0;padding:0;list-style:none;display:grid;gap:0}
+.path li{display:grid;grid-template-columns:90px 1fr;gap:20px;padding:20px 0;border-bottom:1px solid var(--line)}
+.path li:last-child{border-bottom:0}
+.year{font-family:var(--display);font-weight:700;font-size:1.5rem;color:var(--accent)}
+.path h3{font-size:1.2rem;margin-bottom:2px}
+.path p{margin:0;color:var(--muted)}
+.score{display:inline-block;margin-top:8px;font-weight:600;font-size:.9rem;padding:3px 12px;border-radius:999px;background:var(--chip)}
+
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px}
+.card h3{font-size:1.1rem;margin-bottom:12px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.tags li{padding:4px 12px;border-radius:8px;background:var(--chip);font-size:.92rem}
+
+.contact{display:grid;gap:12px}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:10px;justify-content:space-between;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 18px}
+.row>div{min-width:0}
+.row .v{font-weight:600;overflow-wrap:anywhere;user-select:all}
+.copy{font:600 .85rem var(--body);padding:7px 14px;border-radius:999px;border:1.5px solid var(--line);background:transparent;color:var(--fg);cursor:pointer}
+.copy:hover{border-color:var(--accent)}
+footer{padding-block:32px 48px;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
+
+@media (max-width:720px){
+  header.hero{grid-template-columns:1fr;gap:24px;padding-block:36px 28px}
+  .portrait{width:180px}
+  .two{grid-template-columns:1fr}
+  .path li{grid-template-columns:1fr;gap:4px}
+}
+@media (prefers-reduced-motion:no-preference){.btn,.copy{transition:transform .15s}.btn:hover,.copy:hover{transform:translateY(-2px)}}
+</style>
+
+<div class="wrap">
+<header class="hero">
+  <img class="portrait" alt="Faria Jahan Toma" src="image.jpg">
+  <div>
+    <span class="label">Teaching portfolio</span>
+    <h1>Faria Jahan Toma</h1>
+    <p class="role"><b>B.Sc in Computer Science &amp; Engineering</b> · Aspiring teacher of ICT, Science and Mathematics</p>
+    <p class="objective">I want to build a career as a teacher where I can share knowledge, develop students' skills and support their academic growth in a positive learning environment.</p>
+    <div class="cta">
+      <a class="btn" href="#contact">Get in touch</a>
+      <a class="btn ghost" href="#education">See education</a>
+    </div>
+  </div>
+</header>
+
+<section id="teaching">
+  <span class="label">Experience</span>
+  <h2>Teaching and tutoring</h2>
+  <ul class="subjects" aria-label="Subjects taught">
+    <li>ICT</li><li>Science</li><li>Mathematics</li>
+  </ul>
+  <ul class="list">
+    <li>Taught ICT, Science and Mathematics to secondary and higher secondary students through home tutoring.</li>
+    <li>Provided informal tutoring and study support.</li>
+    <li>Assisted classmates and juniors in academic subjects.</li>
+    <li>Skilled in explaining technical topics in simple ways.</li>
+  </ul>
+</section>
+
+<section id="education">
+  <span class="label">Education</span>
+  <h2>Academic path</h2>
+  <ol class="path">
+    <li>
+      <div class="year">2026</div>
+      <div>
+        <h3>B.Sc in CSE</h3>
+        <p>Shanto-Mariam University of Creative Technology</p>
+        <span class="score">CGPA 3.67 / 4.00</span>
+      </div>
+    </li>
+    <li>
+      <div class="year">2020</div>
+      <div>
+        <h3>HSC, Science</h3>
+        <p>Vawal Badre Alam Government College</p>
+        <span class="score">GPA 5.00 / 5.00</span>
+      </div>
+    </li>
+    <li>
+      <div class="year">2018</div>
+      <div>
+        <h3>SSC, Science</h3>
+        <p>Alekjan Girls High School</p>
+        <span class="score">GPA 5.00 / 5.00</span>
+      </div>
+    </li>
+  </ol>
+</section>
+
+<section id="skills">
+  <span class="label">Skills</span>
+  <h2>What I bring to a classroom</h2>
+  <div class="two">
+    <div class="card">
+      <h3>Computer skills</h3>
+      <ul class="tags">
+        <li>MS Word</li><li>MS Excel</li><li>MS PowerPoint</li><li>Trello project management</li><li>Report writing</li><li>Documentation</li>
+      </ul>
+      <h3 style="margin-top:22px">Languages</h3>
+      <p style="margin:0">Fluent in speaking, reading and writing in <b>Bengali</b> and <b>English</b>.</p>
+    </div>
+    <div class="card">
+      <h3>Personal strengths</h3>
+      <ul class="list">
+        <li>Explains complex topics in a simple, engaging way</li>
+        <li>Strong classroom management and organizational skills</li>
+        <li>Strong communication and presentation skills</li>
+        <li>Works under pressure, alone or in a team</li>
+        <li>Honest, punctual and committed to professional ethics</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <span class="label">Contact</span>
+  <h2>Let's talk</h2>
+  <div class="contact">
+    <div class="row"><div><div class="label">Email</div><div class="v">fariajahan16812@gmail.com</div></div><button class="copy" type="button" data-copy="fariajahan16812@gmail.com">Copy</button></div>
+    <div class="row"><div><div class="label">Phone</div><div class="v">01736682951</div></div><button class="copy" type="button" data-copy="01736682951">Copy</button></div>
+    <div class="row"><div><div class="label">Whatsapp</div><div class="v">01635544946</div></div><button class="copy" type="button" data-copy="01635544946">Copy</button></div>
+  </div>
+</section>
+
+<footer>© Faria Jahan Toma · Gazipur, Bangladesh</footer>
+</div>
+
+<script>
+document.querySelectorAll('.copy').forEach(function(b){
+  b.addEventListener('click',function(){
+    var t=b.getAttribute('data-copy');
+    function done(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1500)}
+    function fallback(){var r=document.createRange();r.selectNodeContents(b.closest('.row').querySelector('.v'));var s=getSelection();s.removeAllRanges();s.addRange(r)}
+    try{navigator.clipboard.writeText(t).then(done,fallback)}catch(e){fallback()}
+  });
+});
+</script>
